@@ -1,5 +1,3 @@
-# 05 — Panduan UI & Design System
-
 Dokumen ini menjelaskan filosofi desain, palet warna, tipografi, komponen, dan aturan interaksi yang digunakan di TaskFlow. Seluruh nilai berikut adalah **token aktual** yang didefinisikan di [taskflow.css](taskflow/src/main/resources/taskflow.css) dan dipakai oleh kelas-kelas di paket `view/`.
 
 ---
