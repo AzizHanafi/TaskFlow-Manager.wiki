@@ -1,4 +1,4 @@
-Dokumen ini menjelaskan filosofi desain, palet warna, tipografi, komponen, dan aturan interaksi yang digunakan di TaskFlow. Seluruh nilai berikut adalah **token aktual** yang didefinisikan di [taskflow.css](taskflow/src/main/resources/taskflow.css) dan dipakai oleh kelas-kelas di paket `view/`.
+Dokumen ini menjelaskan filosofi desain, palet warna, tipografi, komponen, dan aturan interaksi yang digunakan di TaskFlow. Seluruh nilai berikut adalah **token aktual** yang didefinisikan di [taskflow.css](https://github.com/AzizHanafi/TaskFlow-Manager/blob/main/taskflow/src/main/resources/taskflow.css) dan dipakai oleh kelas-kelas di paket `view/`.
 
 ---
 
@@ -6,12 +6,12 @@ Dokumen ini menjelaskan filosofi desain, palet warna, tipografi, komponen, dan a
 
 TaskFlow menerapkan prinsip **"calm software"** yang terinspirasi dari Notion dan Linear:
 
-- **Minimalis dan fungsional** — tidak ada gradien, tekstur, atau dekorasi yang tidak perlu.
-- **Whitespace adalah elemen desain** — spasi yang lega membantu fokus pengguna.
-- **Warna hanya muncul ketika berarti** — hijau hanya untuk status selesai, warna kategori hanya pada badge.
-- **Tipografi netral** — Inter, sans-serif modern, dengan fallback `Segoe UI` / `system-ui`.
-- **Animasi halus** — transisi 150 ms untuk hover dan state changes; tidak ada bouncing.
-- **Konsistensi melalui token** — setiap warna, spasi, dan radius menggunakan token yang dapat diubah serentak.
+- **Minimalis dan fungsional** tidak ada gradien, tekstur, atau dekorasi yang tidak perlu.
+- **Whitespace adalah elemen desain** spasi yang lega membantu fokus pengguna.
+- **Warna hanya muncul ketika berarti** hijau hanya untuk status selesai, warna kategori hanya pada badge.
+- **Tipografi netral** Inter, sans-serif modern, dengan fallback `Segoe UI` / `system-ui`.
+- **Animasi halus** transisi 150 ms untuk hover dan state changes; tidak ada bouncing.
+- **Konsistensi melalui token** setiap warna, spasi, dan radius menggunakan token yang dapat diubah serentak.
 
 ---
 
