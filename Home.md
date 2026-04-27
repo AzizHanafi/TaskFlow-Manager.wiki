@@ -6,9 +6,9 @@
  
 ## Apa itu TaskFlow?
  
-**TaskFlow** adalah aplikasi To-Do List Manager berbasis Java yang dirancang untuk mahasiswa dan profesional. Dibangun dengan filosofi desain minimal — banyak whitespace, tidak ada dekorasi berlebihan, satu aksen warna untuk hal yang benar-benar penting.
+**TaskFlow** adalah aplikasi To-Do List Manager berbasis Java yang dirancang untuk mahasiswa dan profesional. Dibangun dengan filosofi desain minimal  banyak whitespace, tidak ada dekorasi berlebihan, satu aksen warna untuk hal yang benar-benar penting.
  
-Terinspirasi dari **Notion** dan **Linear** — fungsional sekaligus tasteful.
+Terinspirasi dari **Notion** dan **Linear**.
  
 ---
  
