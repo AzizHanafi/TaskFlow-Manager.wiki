@@ -15,7 +15,7 @@ Halaman ini mencatat seluruh pustaka, dokumentasi resmi, dan inspirasi desain ya
 9. Gamma, E., Helm, R., Johnson, R., & Vlissides, J. (1994). *Design Patterns: Elements of Reusable Object-Oriented Software*. Addison-Wesley. _(Rujukan pola Observer dan MVC.)_
 10. Bloch, J. (2017). *Effective Java* (3rd ed.). Addison-Wesley Professional. _(Rujukan praktik penulisan kode Java idiomatis: builder, validasi, immutability.)_
 11. Sommerville, I. (2016). *Software Engineering* (10th ed.). Pearson. _(Rujukan metodologi pengembangan iteratif & dokumentasi.)_
-12. Pressman, R. S., & Maxim, B. R. (2020). *Software Engineering: A Practitioner's Approach* (9th ed.). McGraw-Hill Education. _(Buku ajar mata kuliah RPL — referensi siklus hidup perangkat lunak.)_
+12. Pressman, R. S., & Maxim, B. R. (2020). *Software Engineering: A Practitioner's Approach* (9th ed.). McGraw-Hill Education. _(Buku ajar mata kuliah RPL referensi siklus hidup perangkat lunak.)_
 
 > Lengkapi nomor 11–12 dengan **buku ajar yang benar-benar dipakai** di kelas Anda; ganti judul/penulis bila berbeda.
 
