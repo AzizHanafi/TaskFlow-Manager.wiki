@@ -68,7 +68,7 @@ Bagian ini mendokumentasikan struktur entitas yang digunakan TaskFlow secara int
 | `PRIBADI` | `"Pribadi"` | `#E11D48` (merah marun) | `#FFF1F2` |
 | `LAINNYA` | `"Lainnya"` | `#71717A` (abu-abu) | `#F4F4F5` |
 
-Label dipakai di sidebar, badge kartu tugas, dan chip pemilih kategori di modal. Pemetaan warna didefinisikan baik di [taskflow.css](src/main/resources/taskflow.css) (untuk styling) maupun di `SidebarView.CAT_DOT_COLOR` (untuk dot kategori di sidebar).
+Label dipakai di sidebar, badge kartu tugas, dan chip pemilih kategori di modal. Pemetaan warna didefinisikan baik di [taskflow.css](https://github.com/Feayes/TaskFlow-Manager/blob/main/taskflow/src/main/resources/taskflow.css) (untuk styling) maupun di `SidebarView.CAT_DOT_COLOR` (untuk dot kategori di sidebar).
 
 ---
 
