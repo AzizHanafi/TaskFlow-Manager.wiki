@@ -64,7 +64,7 @@ Saat ini TaskFlow **belum memiliki suite pengujian otomatis** (mis. JUnit). Veri
 Daftar fitur yang dapat ditambahkan setelah versi pertama stabil:
 
 1. **Unit test JUnit 5** untuk `TaskManager` (CRUD + perhitungan progress) dan `JsonStorage` (round-trip serialize/deserialize, recovery dari berkas korup).
-2. **Edit Task** — modal dengan prefill dan tombol "Save changes".
+2. **Edit Task** modal dengan prefill dan tombol "Save changes".
 3. **Reminder/notifikasi** sistem berbasis `java.util.Timer` saat aplikasi berjalan.
 4. **Deadline bertipe tanggal** dengan `LocalDate` + `DatePicker` JavaFX, plus pengurutan dan highlight terlewat.
 5. **Pengurutan & pengelompokan** (mis. urut prioritas, kelompok per status).
