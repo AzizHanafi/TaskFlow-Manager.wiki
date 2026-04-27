@@ -193,13 +193,13 @@ public void start(Stage stage);   // bootstraps JsonStorage → TaskManager → 
 
 Misalnya Anda ingin menambahkan fitur **"Edit Task"**. Urutan file yang perlu disentuh:
 
-1. **`model/Task.java`** — pastikan setter yang relevan sudah ada (sudah ada untuk semua field).
-2. **`manager/TaskManager.java`** — tambahkan metode `updateTask(String id, ...)` yang memperbarui field berdasarkan id, lalu memanggil `storage.save(tasks)`.
-3. **`controller/TaskController.java`** — tambahkan `updateTask(...)` yang memanggil `manager.updateTask(...)` dan `fireRefresh()`.
-4. **`view/AddTaskModal.java`** — buat overload constructor yang menerima `Task existing` untuk meng-prefill field. Ubah judul modal menjadi "Edit task".
-5. **`view/TaskCardView.java`** — tambah ikon edit (mis. di sebelah trash) yang membuka modal dengan tugas terkait.
-6. **CSS** — biasanya tidak perlu perubahan besar; gunakan kelas yang sama (`.tf-icon-btn`).
-7. **Pengujian manual** — verifikasi semua skenario di [07-testing.md](07-testing.md) tetap lulus.
+1. **`model/Task.java`** → pastikan setter yang relevan sudah ada (sudah ada untuk semua field).
+2. **`manager/TaskManager.java`** → tambahkan metode `updateTask(String id, ...)` yang memperbarui field berdasarkan id, lalu memanggil `storage.save(tasks)`.
+3. **`controller/TaskController.java`** → tambahkan `updateTask(...)` yang memanggil `manager.updateTask(...)` dan `fireRefresh()`.
+4. **`view/AddTaskModal.java`** → buat overload constructor yang menerima `Task existing` untuk meng-prefill field. Ubah judul modal menjadi "Edit task".
+5. **`view/TaskCardView.java`** → tambah ikon edit (mis. di sebelah trash) yang membuka modal dengan tugas terkait.
+6. **CSS** → biasanya tidak perlu perubahan besar; gunakan kelas yang sama (`.tf-icon-btn`).
+7. **Pengujian manual** → verifikasi semua skenario di [07-testing.md](07-testing.md) tetap lulus.
 
 Pola ini berlaku umum: **ubah dari bawah ke atas** (model → manager → controller → view).
 
@@ -285,6 +285,6 @@ Setiap kali `addTask`, `deleteTask`, atau `toggleComplete` dipanggil di `TaskMan
           └─ Files.writeString(file, json, UTF_8)
 ```
 
-Karena `save` selalu mengoverwrite seluruh berkas, tidak ada keadaan parsial pada disk. Trade-off-nya: untuk dataset sangat besar (ribuan tugas) penulisan berulang dapat menjadi lambat — namun dalam skala personal hal ini tidak signifikan.
+Karena `save` selalu mengoverwrite seluruh berkas, tidak ada keadaan parsial pada disk. Trade-off-nya: untuk dataset sangat besar (ribuan tugas) penulisan berulang dapat menjadi lambat namun dalam skala personal hal ini tidak signifikan.
 
 Lokasi berkas dapat di-override dengan `new JsonStorage(Path)` (berguna untuk unit test).
