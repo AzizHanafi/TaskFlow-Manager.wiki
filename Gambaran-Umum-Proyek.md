@@ -61,12 +61,11 @@ Aplikasi ini juga berperan sebagai studi kasus akademik untuk mempraktikkan pola
 
 Pengembangan TaskFlow dilakukan secara **iteratif dan inkremental** dengan langkah-langkah berikut:
 
-1. **Analisis kebutuhan & desain** — menyusun design system (warna, tipografi, komponen) sebelum menulis kode UI, agar konsistensi visual terjaga.
-2. **Perancangan arsitektur MVC** — memisahkan domain (`model`), logika bisnis (`manager`), jembatan UI (`controller`), persistensi (`persistence`), dan presentasi (`view`) ke dalam paket terpisah.
-3. **Implementasi lapis-per-lapis (bottom-up)** — model → persistence → manager → controller → view, sehingga setiap lapis dapat diuji terlebih dahulu sebelum lapis di atasnya.
-4. **Penerapan design system ke JavaFX CSS** — translasi token CSS web ke dialek JavaFX CSS (mis. `-fx-background-color`, `-fx-background-radius`).
-5. **Pengujian manual** menyeluruh untuk seluruh skenario pengguna (lihat [07-testing.md](07-testing.md)).
-6. **Dokumentasi** — penyusunan wiki ini sebagai langkah terakhir setelah seluruh fitur stabil.
+1. **Analisis kebutuhan & desain** <br> menyusun design system (warna, tipografi, komponen) sebelum menulis kode UI, agar konsistensi visual terjaga.
+2. **Perancangan arsitektur MVC** <br> memisahkan domain (`model`), logika bisnis (`manager`), jembatan UI (`controller`), persistensi (`persistence`), dan presentasi (`view`) ke dalam paket terpisah.
+3. **Implementasi lapis-per-lapis (bottom-up)** <br> model → persistence → manager → controller → view, sehingga setiap lapis dapat diuji terlebih dahulu sebelum lapis di atasnya.
+4. **Penerapan design system ke JavaFX CSS** <br> translasi token CSS web ke dialek JavaFX CSS (mis. `-fx-background-color`, `-fx-background-radius`).
+5. **Dokumentasi** <br> penyusunan wiki ini sebagai langkah terakhir setelah seluruh fitur stabil.
 
 Pendekatan **MVC** dipilih karena:
 - Memudahkan pembagian kerja antar anggota tim (UI vs. logika).
